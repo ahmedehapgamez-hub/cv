@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أحمد إيهاب | الملف الرقمي الفاخر</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" media="print" onload="this.media='all'">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="particles-bg"></canvas>
+    <div class="cursor-glow" id="mouse-glow"></div>
+
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="#about" class="active"><i class="fa-solid fa-user"></i><span>من أنا</span></a></li>
+            <li><a href="#skills"><i class="fa-solid fa-brain"></i><span>المهارات</span></a></li>
+            <li><a href="#experience"><i class="fa-solid fa-briefcase"></i><span>الخبرات</span></a></li>
+            <li><a href="#portfolio"><i class="fa-solid fa-file-pdf"></i><span>الوثائق</span></a></li>
+            <li><a href="#contact"><i class="fa-solid fa-phone"></i><span>تواصل</span></a></li>
+            <li><a href="#social"><i class="fa-solid fa-hashtag"></i><span>سوشيال</span></a></li>
+        </ul>
+    </nav>
+
+    <div class="main-container">
+
+        <section id="about" class="card-premium hero-section">
+            <div class="avatar-wrapper">
+                <img src="personal-image.jpg" alt="أحمد إيهاب" onerror="this.src='https://via.placeholder.com/110/0d0d11/e5c158?text=احمد'">
+            </div>
+            <h1>أحمد إيهاب</h1>
+            <a href="https://maps.google.com" target="_blank" class="tag-location">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>مدينة السادات، المنوفية</span>
+            </a>
+            <p class="bio-text">
+                طالب في قسم الكيمياء بكلية العلوم - جامعة مدينة السادات. أجمع بين قوة التحليل العلمي المنهجي وشغفي العميق بالتدقيق المالي وإدارة الحسابات، بجانب كوني مطور ويب متفوق في تشييد منصات رقمية تفاعلية جذابة وعالية الكفاءة.
+            </p>
+        </section>
+
+        <section id="skills" class="card-premium">
+            <h2 class="title-premium"><i class="fa-solid fa-chart-pie"></i> الكفاءات الإستراتيجية</h2>
+            <div class="skills-wrapper">
+                <div class="skill-node">
+                    <div class="skill-meta"><span>هندسة واجهات الويب (Frontend)</span><span>90%</span></div>
+                    <div class="progress-track"><div class="progress-fill" data-progress="90%"></div></div>
+                </div>
+                <div class="skill-node">
+                    <div class="skill-meta"><span>المحاسبة والتحليل المالي</span><span>85%</span></div>
+                    <div class="progress-track"><div class="progress-fill" data-progress="85%"></div></div>
+                </div>
+                <div class="skill-node">
+                    <div class="skill-meta"><span>التحليل الكيميائي والبحث العلمي</span><span>95%</span></div>
+                    <div class="progress-track"><div class="progress-fill" data-progress="95%"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="card-premium">
+            <h2 class="title-premium"><i class="fa-solid fa-shield-halved"></i> سجل الخبرات المهنية</h2>
+            <div class="luxury-timeline">
+                <div class="node-item">
+                    <div class="node-title">تطوير الويب والنظم البرمجية</div>
+                    <div class="node-date">مستقل / منصات تعليمية ومشروع KLC</div>
+                    <div class="node-desc">العمل على بناء وتصميم لوحات تحكم ديناميكية، ومتاجر إلكترونية متجاوبة بالكامل لخدمة المشاريع البرمجية بدقة وكفاءة.</div>
+                </div>
+                <div class="node-item">
+                    <div class="node-title">العلوم والبحث الأكاديمي</div>
+                    <div class="node-date">كلية العلوم - جامعة مدينة السادات</div>
+                    <div class="node-desc">دراسة الكيمياء المكثفة التي ساهمت في بناء عقلية تحليلية متطورة ومنظمة قادرة على تفكيك التحديات وحلها.</div>
+                </div>
+                <div class="node-item">
+                    <div class="node-title">المحاسبة والتطوير الحر</div>
+                    <div class="node-date">إدارة مالية حرة</div>
+                    <div class="node-desc">مراجعة وتنظيم الحسابات والقدرة على بناء وتحليل القوائم المالية بمهارة بما يواكب تطلعات ريادة الأعمال الحديثة.</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="card-premium">
+            <h2 class="title-premium"><i class="fa-solid fa-signature"></i> الوثائق والملفات الرسمية</h2>
+            <div class="action-container">
+                <a href="https://drive.google.com/your-cv-file.pdf" target="_blank" class="btn-luxury btn-primary">
+                    <i class="fa-solid fa-file-pdf"></i> فتح وتحميل السيرة الذاتية (CV)
+                </a>
+                <a href="https://drive.google.com/your-cover-letter.pdf" target="_blank" class="btn-luxury btn-secondary">
+                    <i class="fa-solid fa-envelope-open-text"></i> فتح خطاب التغطية (Cover Letter)
+                </a>
+            </div>
+        </section>
+
+        <section id="contact" class="card-premium">
+            <h2 class="title-premium"><i class="fa-solid fa-address-book"></i> قنوات التواصل المباشر</h2>
+            <div class="social-matrix">
+                <a href="tel:+201200000000" class="matrix-item"><i class="fa-solid fa-phone" style="color:#e5c158;"></i><span>إتصال هاتفى</span></a>
+                <a href="https://wa.me/201200000000" target="_blank" class="matrix-item"><i class="fa-brands fa-whatsapp" style="color:#25D366;"></i><span>واتساب</span></a>
+                <a href="mailto:your-email@example.com" class="matrix-item"><i class="fa-solid fa-envelope" style="color:#EA4335;"></i><span>الإيميل</span></a>
+            </div>
+        </section>
+
+        <section id="social" class="card-premium">
+            <h2 class="title-premium"><i class="fa-solid fa-share-nodes"></i> منصات التواصل الاجتماعي</h2>
+            <div class="social-matrix social-four">
+                <a href="https://linkedin.com/in/username" target="_blank" class="matrix-item"><i class="fa-brands fa-linkedin-in" style="color:#0077B5;"></i><span>لينكد إن</span></a>
+                <a href="https://facebook.com/username" target="_blank" class="matrix-item"><i class="fa-brands fa-facebook-f" style="color:#1877F2;"></i><span>فيسبوك</span></a>
+                <a href="https://instagram.com/username" target="_blank" class="matrix-item"><i class="fa-brands fa-instagram" style="color:#E1306C;"></i><span>إنستجرام</span></a>
+                <a href="https://x.com/username" target="_blank" class="matrix-item"><i class="fa-brands fa-x-twitter" style="color:#fff;"></i><span>منصة X</span></a>
+            </div>
+        </section>
+    </div>
+
+    <footer class="premium-footer">
+        <div class="footer-content">
+            <p class="footer-brand">كافة الحقوق محفوظة </p>
+            <div class="footer-badge">prime 01028371799</div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
